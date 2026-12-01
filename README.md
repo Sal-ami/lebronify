@@ -2,10 +2,9 @@
 
 # lebronify
 
-a new technology that turns any image into LeBron James. nobody asked for it, and that has never stopped a project like this before.
+a new technology that turns any image into LeBron James.
 
-You hand it a picture and it hands the same picture back with the pieces rearranged until the whole thing looks like LeBron. Nothing gets added and nothing gets thrown away, because the program only ever moves pixels from one square to another.
-
+You hand it a picture and it hands the same picture back with the pieces rearranged until the whole thing looks like LeBron. 
 ## How to use
 
 **Drop an image into the source box, change the settings if you are the type to change settings, and press start.** The grid rearranges itself live while the solver runs, and when it finishes you can replay the change as an animation or save the result as a gif. the lover the proximity and the higher the grid size(resolution), the higher the quality and the time it takes to finish. *NOTE: i would recommend that proximity should be at "6" and grid size(resolution) be at "168"
