@@ -2,7 +2,7 @@
 
 # lebronify
 
-a new technology that turns any image into LeBron James. "Yes i stol- umh i got inspired from Spu7Nix's [obamify](https://github.com/Spu7Nix/obamify) repo too
+a new technology that turns any image into LeBron James. "Yes i stol- umh i got inspired from Spu7Nix's [obamify](https://github.com/Spu7Nix/obamify) readme too"
 
 You hand it a picture and it hands the same picture back with the pieces rearranged until the whole thing looks like LeBron. 
 ## How to use
